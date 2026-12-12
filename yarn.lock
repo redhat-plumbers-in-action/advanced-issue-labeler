@@ -897,14 +897,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/ncc@npm:^0.38.4":
-  version: 0.38.4
-  resolution: "@vercel/ncc@npm:0.38.4"
+"@vercel/ncc@npm:^0.45.0":
+  version: 0.45.1
+  resolution: "@vercel/ncc@npm:0.45.1"
   dependencies:
     node-gyp: "npm:latest"
   bin:
     ncc: dist/ncc/cli.js
-  checksum: 10c0/dd6f5e95c09aa2db957788dd1fc7e5dc208b5268dc19a1560f8a71c1b18d234bb8ca0990f972051efcbc8d1cc5458242168bbdca54212a605ed0b4f680d3d876
+  checksum: 10c0/92d9ca8437ec2751396ee70fd40b315170c6e0f75d3ca25004ee0adfa2da3b3ff46d17eb339745e167181e10ce7f3a7e867a1d8095102c760d65ed006658462c
   languageName: node
   linkType: hard
 
@@ -1055,7 +1055,7 @@ __metadata:
     "@probot/octokit-plugin-config": "npm:^4.1.0"
     "@total-typescript/ts-reset": "npm:^0.6.1"
     "@types/node": "npm:^24.10.1"
-    "@vercel/ncc": "npm:^0.38.4"
+    "@vercel/ncc": "npm:^0.45.0"
     "@vitest/coverage-v8": "npm:^3.2.4"
     js-yaml: "npm:^4.1.1"
     prettier: "npm:^3.6.2"
